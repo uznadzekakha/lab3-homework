@@ -1,0 +1,10 @@
+[This file will be generated when you run audio_pipeline.py with your test_audio.mp3 file]
+
+The pipeline will:
+1. Transcribe your audio
+2. Detect and redact PII (names, credit cards, phones, emails, dates)
+3. Save the redacted transcript here
+
+Example format:
+This is an example of what the redacted transcript might look like. [NAME_REDACTED] mentioned that artificial intelligence is transforming technology. The credit card number [CREDIT_CARD_REDACTED] was also mentioned in the recording.
+
